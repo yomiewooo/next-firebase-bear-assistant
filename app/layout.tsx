@@ -15,8 +15,8 @@ const geistMono = localFont({
 })
 
 export const metadata: Metadata = {
-  title: 'CodeGuide Starter Pro',
-  description: 'Starter kit from codeguide.dev',
+  title: 'Cute Bear Assistant - Backend',
+  description: 'Backend for the Cute Bear Assistant mobile app with scheduled notifications and AI summarization',
 }
 
 export default function RootLayout({
